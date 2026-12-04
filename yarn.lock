@@ -961,7 +961,7 @@ __metadata:
     eslint-plugin-react-hooks: "npm:^7.1.1"
     eslint-plugin-react-refresh: "npm:^0.5.8"
     globals: "npm:^17.14.0"
-    jotai: "npm:^3.0.2"
+    jotai: "npm:^3.1.0"
     jsdom: "npm:^31.0.1"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
@@ -2894,9 +2894,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jotai@npm:^3.0.2":
-  version: 3.0.2
-  resolution: "jotai@npm:3.0.2"
+"jotai@npm:^3.1.0":
+  version: 3.1.0
+  resolution: "jotai@npm:3.1.0"
   peerDependencies:
     "@types/react": ">=18.0.0"
     react: ">=18.0.0"
@@ -2905,7 +2905,7 @@ __metadata:
       optional: true
     react:
       optional: true
-  checksum: 10c0/c2d7824305e3451651acade0ea7e877e2e7e67b0efa213da210ffeb39b84b9103aa98f9f7534709bb22dd4fab74985e37ab19bbbb3fe9592c2015b8ad09877aa
+  checksum: 10c0/387ce66451a6403b85c198938735e3aec83ff393fc8659c60f7c3ed4bf275d3f765f0811d42a1fa71490c6e89af76d7b1a220e250b287de53f94a214c4b5cdc0
   languageName: node
   linkType: hard
 
