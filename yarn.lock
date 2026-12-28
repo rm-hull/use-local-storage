@@ -925,7 +925,7 @@ __metadata:
     jsdom: "npm:^31.3.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    tsdown: "npm:^0.23.11"
+    tsdown: "npm:^0.23.12"
     typescript: "npm:^6.0.2"
     typescript-eslint: "npm:^8.77.0"
     vite: "npm:^8.4.6"
@@ -4272,9 +4272,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tsdown@npm:^0.23.11":
-  version: 0.23.11
-  resolution: "tsdown@npm:0.23.11"
+"tsdown@npm:^0.23.12":
+  version: 0.23.12
+  resolution: "tsdown@npm:0.23.12"
   dependencies:
     cac: "npm:^7.1.1"
     defu: "npm:^6.1.7"
@@ -4283,7 +4283,7 @@ __metadata:
     import-without-cache: "npm:^0.4.1"
     obug: "npm:^3.0.0"
     picomatch: "npm:^4.0.7"
-    rolldown: "npm:~1.5.1"
+    rolldown: "npm:~1.6.0"
     rolldown-plugin-dts: "npm:^0.31.3"
     tinyexec: "npm:^1.5.1"
     tinyglobby: "npm:^0.2.17"
@@ -4292,8 +4292,8 @@ __metadata:
     verkit: "npm:^0.5.0"
   peerDependencies:
     "@arethetypeswrong/core": ^0.18.1
-    "@tsdown/css": 0.23.11
-    "@tsdown/exe": 0.23.11
+    "@tsdown/css": 0.23.12
+    "@tsdown/exe": 0.23.12
     "@vitejs/devtools": "*"
     publint: ^0.3.8
     tsx: "*"
@@ -4321,7 +4321,7 @@ __metadata:
       optional: true
   bin:
     tsdown: ./dist/run.mjs
-  checksum: 10c0/98c7537de5325340e4d18c6656c37ae1c38e69cef09f5892b1e7b2e9e2a8e1096b8aed5352da872af63740deb8b441d706b2f0e6058cd7dcdad800fe3c2b7648
+  checksum: 10c0/e0883ada66b4b773ade0a22ece65f06b1ec275f67c4d3b324c6b3d24eef83c7e860b9d70f3b7137d3276fe862635c22df2cb702766771bcc35d79cb6f5c91962
   languageName: node
   linkType: hard
 
